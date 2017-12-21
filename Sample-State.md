@@ -18,7 +18,8 @@ WIP
         shortenedName: '17'
         imageURL: 'https://preview.ibb.co/mzydN6/17L.jpg',
         membersIds: [1,2,3],
-        channelsIds: [12,13,18]
+        channelsIds: [12,13,18],
+        ord: 0
       },
       4: {
         id: 4,
@@ -26,7 +27,8 @@ WIP
         shortenedName: 'D2'
         imageURL: '',
         membersIds: [1,2,4],
-        channelsIds: [15,20]
+        channelsIds: [15,20],
+        ord: 1
       }
     },
     channels: {
@@ -74,8 +76,7 @@ WIP
     username: 'rob',
     serverIds: [3,4],
     dmIds: [2],
-    friendIds: [2],
-    serverListMap: [[1,3],[2,4]]
+    friendIds: [2]
   },
   ui: {
     errors: {

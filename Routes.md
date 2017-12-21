@@ -28,4 +28,9 @@
 `GET /api/dms` - returns dms that current user is part of
 `POST /api/dms` - creates a new dm
 
+## Message
+
+`GET /api/messages` - returns messages based on `data/params`
+`POST /api/messages` - adds a new message
+
 

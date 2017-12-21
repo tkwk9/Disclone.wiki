@@ -28,6 +28,10 @@
 ![](https://preview.ibb.co/mzydN6/DM_1.jpg)
 
 ### NavContainer - Server
+* `NavContainer`
+  * `ChannelsContainer`
+    * `CategoryDiv`
+    * `ChannelButton`
 
 ### ChatContainer
 tbd

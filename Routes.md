@@ -1,16 +1,16 @@
 
 `/login`  
-`/signup`
-`/dms` - shows friends list
-`/dms/:dmId` - shows a particular dm
-`/server/:serverId/:channelId` - shows a server and a channel. it always defaults to the first channelId
+`/signup`  
+`/dms` - shows friends list  
+`/dms/:dmId` - shows a particular dm  
+`/server/:serverId/:channelId` - shows a server and a channel. it always defaults to the first channelId  
+  
+## users
 
-users
+`GET /api/users` - returns users filtered by data/params  
+`POST /api/users` - signup  
 
-GET /api/users - returns users filtered by data/params
-POST /api/users - signup
+## servers/channels  
 
-servers/channels
-
-GET /api/servers - returns servers and related channels filtered by data/params
-GET /api/servers/:id - returns a server and
+`GET /api/servers` - returns servers and related channels filtered by data/params  
+`GET /api/servers/:id` - returns a server and  

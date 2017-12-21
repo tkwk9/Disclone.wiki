@@ -34,33 +34,56 @@ WIP
         id: 15,
         name: 'general',
         serverId: 4,
-        chatLogIds: [2,5,9,10,13,15,19,20,22,24,28]
+        chatLogIds: [2,5,9,10,13,15,19,20,22,24,28],
+        ord: 0
       },
       20: {
         id: 20,
         name: 'random',
         serverId: 4,
-        chatLogIds: [3,4,6,7]
+        chatLogIds: [3,4,6,7],
+        ord: 1
       }
     },
     directMessages: {
       2: {
         id: 2,
         participantIds: [1,2],
-        chatLogIds: [8,9,11,12]
+        chatLogIds: [8,9,11,12],
+        ord: 0
       }
     },
     chatLogs: {
       3: {
         id: 3,
         authorId: 1,
-        content: 'lol'
+        content: 'lol',
+        timestamp: '2017-12-20 18:55:38'
       },
       4: {
         id: 4,
         authorId: 2,
-        content: 'wat'
+        content: 'wat',
+        timestamp: '2017-12-20 18:55:52'
       }
+    }
+  },
+  currentUser: {
+    id: 1,
+    email: 'rob@rob.com',
+    username: 'rob',
+    serverIds: [3,4],
+    dmIds: [2],
+    friendIds: [2],
+    serverListMap: [[1,3],[2,4]]
+  },
+  ui: {
+    errors: {
+      tbd: ['tbd']
+    },
+    selector: {
+      selectedServer: 2,
+      selectedNavComp: 0
     }
   }
 }

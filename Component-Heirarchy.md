@@ -12,15 +12,22 @@
 
 ### ServerContainer
 * `ServerContainer`
-  * `DMButton`
+  * `DMListButton`
   * `ServerList`
     * `ServerButton`
     * `NewServerButton`
 
 ![](https://preview.ibb.co/dmN526/Server_Container.jpg)
 
-### NavContainer
+### NavContainer - DM
+* `NavContainer`
+  * `DMContainer`
+    * `FriendsButton`
+    * `DMButton`
+
 ![](https://preview.ibb.co/mzydN6/DM_1.jpg)
+
+### NavContainer - Server
 
 ### ChatContainer
 tbd

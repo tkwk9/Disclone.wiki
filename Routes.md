@@ -1,4 +1,4 @@
-#FE
+# FE
 
 `/login`  
 `/signup`  
@@ -6,7 +6,7 @@
 `/dms/:dmId` - shows a particular dm  
 `/server/:serverId/:channelId` - shows a server and a channel. it always defaults to the first channelId  
 
-#BE
+# BE
 ## Users
 
 `GET /api/users` - returns users filtered by `data/params`  

@@ -1,6 +1,5 @@
 
-`/login`
-
+`/login`  
 `/signup`
 `/dms` - shows friends list
 `/dms/:dmId` - shows a particular dm

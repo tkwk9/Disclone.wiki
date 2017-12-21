@@ -1,9 +1,9 @@
 ## New User
-
+`NewUserForm`
 ![](https://preview.ibb.co/kzvKUm/New_User.jpg)
 
 ## Sessions
-
+`SessionForm`
 ![](https://preview.ibb.co/kZZDpm/Session.jpg)
 
 ## Main

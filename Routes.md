@@ -9,7 +9,7 @@
 # BE
 ## Users
 
-`GET /api/users` - returns users filtered by `data/params`  
+`GET /api/users` - returns users filtered by `data/params`   
 `POST /api/users` - signup  
 
 ## Servers/Channels  

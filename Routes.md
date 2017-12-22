@@ -25,7 +25,7 @@
 
 ## DMs
 
-`GET /api/dms` - returns dms that current user is part of
+`GET /api/dms` - returns dms that current user is part of  
 `POST /api/dms` - creates a new dm
 
 ## Message

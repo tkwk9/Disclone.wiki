@@ -30,7 +30,7 @@
 
 ## Message
 
-`GET /api/messages` - returns messages based on `data/params`
+`GET /api/messages` - returns messages based on `data/params`  
 `POST /api/messages` - adds a new message
 
 

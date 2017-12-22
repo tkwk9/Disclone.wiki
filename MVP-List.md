@@ -2,7 +2,7 @@
 
 ### 1. Auth/guest login
 ### 2. Production README
-### 3. Hosting on Heroky
+### 3. Hosting on Heroku
 ### 4. Live chat (Direct Message)
 * User can communicate with each other in a one on one chat environment
 * Dope styling

@@ -17,7 +17,7 @@
 `GET /api/servers` - returns servers that current user is part of  
 `GET /api/servers/:id` - returns a server and related channels  
 `POST /api/servers` - creates a new server  
-`POST /api/servers/:server_id/channel - Creates a new Channel under a server id  
+`POST /api/servers/:server_id/channel` - Creates a new Channel under a server id  
 `PATCH /api/servers/:id` - updates a server  
 `PATCH /api/channels/:id` - updates a channel  
 `DELETE /api/servers/:id` - deletes a server  

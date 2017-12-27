@@ -3,7 +3,7 @@
 ### 1. Auth/guest login - EOD W8D2
 ### 2. Production README 
 ### 3. Hosting on Heroku - EOD W8D2
-### 4. Live chat (Direct Message)n - EOD W8D5
+### 4. Live chat (Direct Message) - EOD W8D5
 * User can communicate with each other in a one on one chat environment
 * Styling
 * Bug-free, seamless navigation

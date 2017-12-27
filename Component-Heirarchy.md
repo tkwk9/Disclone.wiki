@@ -39,8 +39,17 @@
       * `ChatChannelLink`
   * `ServerExplorerFooter`
 
-### ChatContainer
-tbd
+### DMChatContainer
+* ContentContainer
+  * ChatLog
+  * TextBox
+
+### DMChatContainer
+* ContentContainer
+  * ChatLog
+  * TextBox
+  * ServerUserList
 
 ### FriendsContainer
-tbd
+* ContentContainer
+  * Friends

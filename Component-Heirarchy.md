@@ -28,11 +28,6 @@
     * `DMLink`
   * `DMExplorerFooter`
 
-* `DMExplorer`
-  * `DMContainer`
-    * `FriendsButton`
-    * `DMButton`
-
 ![](https://preview.ibb.co/mzydN6/DM_1.jpg)
 
 ### Explorer - Server

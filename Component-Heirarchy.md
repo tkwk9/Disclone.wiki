@@ -31,6 +31,10 @@
 ### Explorer - Server
 * `ServerExplorer`
   * `ServerExplorerHead`
+  * `ServerExplorerContent`
+    * `ChatChannelLink`
+    * `Category`
+      *`ChatChannelLink`
   * `ServerExplorerFooter`
 
 ### ChatContainer

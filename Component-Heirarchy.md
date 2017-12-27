@@ -10,28 +10,28 @@
 
 ## Main
 
-### ServerContainer
+### ServerNav
 * `ServerContainer`
-  * `DMListButton`
+  * `Friends-icon`
+  * `Friends-online`
   * `ServerList`
     * `ServerButton`
-    * `NewServerButton`
+  * `NewServerButton`
 
 ![](https://preview.ibb.co/dmN526/Server_Container.jpg)
 
-### NavContainer - DM
-* `NavContainer`
+### Explorer - DM
+* `DMExplorer`
   * `DMContainer`
     * `FriendsButton`
     * `DMButton`
 
 ![](https://preview.ibb.co/mzydN6/DM_1.jpg)
 
-### NavContainer - Server
-* `NavContainer`
-  * `ChannelsContainer`
-    * `CategoryDiv`
-    * `ChannelButton`
+### Explorer - Server
+* `ServerExplorer`
+  * `ServerExplorerHead`
+  * `ServerExplorerFooter`
 
 ### ChatContainer
 tbd

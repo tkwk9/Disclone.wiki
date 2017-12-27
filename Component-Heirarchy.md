@@ -22,6 +22,13 @@
 
 ### Explorer - DM
 * `DMExplorer`
+  * `DMExplorerHead`
+    * `DMSearch`
+  * `DMExplorerContent`
+    * `DMLink`
+  * `DMExplorerFooter`
+
+* `DMExplorer`
   * `DMContainer`
     * `FriendsButton`
     * `DMButton`
@@ -34,7 +41,7 @@
   * `ServerExplorerContent`
     * `ChatChannelLink`
     * `Category`
-      *`ChatChannelLink`
+      * `ChatChannelLink`
   * `ServerExplorerFooter`
 
 ### ChatContainer
